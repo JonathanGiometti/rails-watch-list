@@ -10,3 +10,117 @@
 // Your CSS partials
 @import "components/index";
 @import "pages/index";
+
+/* GENERAL */
+
+body {
+  background-color: #141414;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+h1 {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+h3 {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+
+/* BUTTONS */
+
+.btn-primary {
+  background-color: #e50914;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+.btn-primary:hover {
+  background-color: #b20710;
+}
+
+.btn-dark {
+  background-color: #333;
+  border: none;
+  border-radius: 8px;
+}
+
+.btn-dark:hover {
+  background-color: #555;
+}
+
+.btn-danger {
+  border-radius: 8px;
+}
+
+
+/* CARDS */
+
+.card {
+  background-color: #222;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  height: 100%;
+  transition: transform 0.3s ease;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  margin-top: 15px;
+}
+
+.card p {
+  color: #cccccc;
+  font-size: 14px;
+}
+
+
+/* MOVIE POSTERS */
+
+.card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+
+/* LINKS */
+
+a {
+  color: #e50914;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #ff4d4d;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 28px;
+  }
+
+  .card img {
+    height: 300px;
+  }
+}
